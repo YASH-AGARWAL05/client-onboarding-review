@@ -1,0 +1,11 @@
+.env
+.venv/
+node_modules/
+dist/
+*.tsbuildinfo
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+private-storage/
+premium-audit.json
