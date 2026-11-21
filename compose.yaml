@@ -19,6 +19,7 @@ services:
     build: ./backend
     environment:
       DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://intake:local_demo_only@db:5432/intake}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
     ports:
       - "127.0.0.1:8000:8000"
     depends_on:
@@ -37,7 +38,7 @@ services:
     volumes:
       - ./frontend:/app
       - web_node_modules:/app/node_modules
-    command: npm run dev -- --host 0.0.0.0
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
 
 volumes:
   postgres_data:

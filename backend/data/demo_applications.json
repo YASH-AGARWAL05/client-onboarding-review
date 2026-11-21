@@ -1,0 +1,38 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000101",
+    "client_email": "alex@northstar.example.test",
+    "company_name": "Northstar Consulting Ltd",
+    "registration_number": "NS-10482",
+    "contact_name": "Alex Rowan",
+    "contact_email": "alex@northstar.example.test",
+    "requested_service": "Operations review",
+    "service_description": "Review the onboarding process for a fictional regional office.",
+    "status": "submitted",
+    "demo_case": "matching_documents"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000102",
+    "client_email": "morgan@brightline.example.test",
+    "company_name": "Brightline Studio Ltd",
+    "registration_number": "BL-22019",
+    "contact_name": "Morgan Ellis",
+    "contact_email": "morgan@brightline.example.test",
+    "requested_service": "Vendor assessment",
+    "service_description": "Assess a fictional supplier intake process.",
+    "status": "submitted",
+    "demo_case": "company_name_conflict"
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000103",
+    "client_email": "alex@northstar.example.test",
+    "company_name": "Northstar Trading Ltd",
+    "registration_number": "NT-34780",
+    "contact_name": "Alex Rowan",
+    "contact_email": "alex@northstar.example.test",
+    "requested_service": "Finance process review",
+    "service_description": "Review a fictional invoice approval process.",
+    "status": "draft",
+    "demo_case": "missing_required_document"
+  }
+]

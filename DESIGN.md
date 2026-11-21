@@ -2,7 +2,7 @@
 
 ## Purpose
 
-A calm, evidence-first workspace for clients submitting company information and reviewers checking it. The Phase 1 screen is a truthful project shell; workflow controls arrive in later phases.
+A calm, evidence-first workspace for clients submitting company information and reviewers checking it. The Phase 2 interface supports real application and review actions while showing document checks as unavailable.
 
 ## North star
 
@@ -19,16 +19,17 @@ The interface should feel like an orderly review desk. Status, source, and next 
 | Accent | `#174f3d` | Focus and primary identity |
 | Border | `#dfe4dd` | Quiet panel boundaries |
 
-Use a compact sans-serif system stack with measured tracking and clear type hierarchy. The Phase 1 shell uses a single accent and a numbered build ledger because the phases have a real order. It uses no inactive navigation or fake metrics.
+Use a compact sans-serif system stack with measured tracking and clear type hierarchy. A single green accent identifies actionable controls and current navigation. Status uses text as well as color; no fake metrics are shown.
 
 ## Layout and behavior
 
-- A narrow header establishes product identity and current build phase.
-- A readable intro states the actual scope.
-- The build ledger and current-scope panel communicate implemented versus planned work.
-- Future workflows will use semantic controls, visible focus, and consistent status language.
-- CSS variables and shared UI primitives will become canonical as interactive screens are introduced in Phase 2.
+- The header establishes product identity and signed-in role.
+- A navigation rail separates client applications from the reviewer queue.
+- Application lists use table rows with company, service, status and update time.
+- A split detail view keeps entered facts distinct from readiness blockers and reviewer actions.
+- The generated shadcn/ui Button is the shared action primitive. Input, textarea, status and notice styles are defined in `frontend/src/index.css`.
+- Tailwind theme colors map to the palette in `frontend/src/index.css`.
 
 ## Responsive and accessibility baseline
 
-The shell collapses to one column below 800px and remains readable at 320px. Scrollbars remain visible, including in forced-colors mode. The page has semantic headings and an explicit main landmark. There are no interactive controls in this phase.
+The detail view collapses to one column at 1000px and navigation becomes horizontal at 780px. At 560px, forms use one column and tables scroll within their card. Scrollbars remain visible, including in forced-colors mode. Controls use native semantics, visible focus, explicit labels and inline errors.

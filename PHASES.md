@@ -18,9 +18,15 @@ Status vocabulary: awaiting approval, approved, in progress, blocked, complete. 
 
 ## Phase 2 — Core Onboarding Workflow
 
-**Status:** awaiting approval
+**Status:** complete
 
 **Completion criteria:** Clients create/edit drafts; submission validation; reviewers begin review/request changes; allowed transitions work and invalid ones fail; cross-client access blocked; approval cannot bypass unsupported document checks. Permission and transition tests pass.
+
+**Important decisions:** Clients cannot submit or resubmit without real required documents, and approval remains blocked until Phase 3 checks exist. Two seeded submitted applications are explicitly synthetic scenario placeholders for reviewer testing. Sessions are revocable database records with Argon2 password hashes, HttpOnly cookies and CSRF tokens. Every write uses an application version check.
+
+**Checks performed:** `docker compose up --build -d` rebuilt and started the Desktop services; `alembic upgrade head` applied `0002_core_workflow`; `alembic current` reported `0002_core_workflow (head)` and `alembic check` reported no new upgrade operations. The explicit demo seed ran twice without duplication, and the database contained the intended three initial applications after browser test data was removed. `docker compose exec -T api pytest -q` passed 6 tests covering login, CSRF, logout, client and workspace scope, draft editing, validation, stale versions and reviewer transitions; `ruff check .` passed. `docker compose exec -T web npm run typecheck` and `npm run build` passed. `docker compose config -q` passed, the strict frontend audit reported zero findings, and `/health` returned `{"status":"ok","database":"connected"}`. Browser checks covered client/reviewer sign-in, client draft creation and editing, submission blockers, reviewer queue filtering and detail, logout, primary-button contrast, and a 375px reviewer view with no horizontal overflow.
+
+**Outstanding limitations:** Required document uploads and verification are Phase 3 work, so clients cannot complete submission or resubmission and reviewers cannot approve yet. Seeded submitted records are synthetic placeholders. Login throttling and account management are not implemented; demo accounts must remain local. Pytest emits one upstream Starlette deprecation warning about its `httpx` test client. No provider credentials are needed.
 
 ## Phase 3 — Document Processing and Validation
 

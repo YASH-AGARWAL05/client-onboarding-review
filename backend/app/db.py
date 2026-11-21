@@ -1,7 +1,10 @@
 import os
+from collections.abc import Generator
+from functools import lru_cache
 
 from sqlalchemy import create_engine, text
 from sqlalchemy.engine import Engine
+from sqlalchemy.orm import Session, sessionmaker
 
 
 def database_url() -> str:
@@ -11,8 +14,15 @@ def database_url() -> str:
     )
 
 
+@lru_cache
 def get_engine() -> Engine:
     return create_engine(database_url(), pool_pre_ping=True)
+
+
+def get_db() -> Generator[Session, None, None]:
+    factory = sessionmaker(bind=get_engine(), expire_on_commit=False)
+    with factory() as session:
+        yield session
 
 
 def database_is_ready() -> bool:
