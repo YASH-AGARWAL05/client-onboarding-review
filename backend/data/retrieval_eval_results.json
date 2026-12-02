@@ -1,0 +1,317 @@
+{
+  "evaluated_at_utc": "2026-12-02T07:57:31.751824+00:00",
+  "mode": "keyword without provider credentials",
+  "k": 5,
+  "cases": [
+    {
+      "id": "policy-approval",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:approval-requirements:v1:c0",
+        "policy:approval-requirements:v1:c1",
+        "policy:document-replacements:v1:c1",
+        "policy:unreadable-evidence:v1:c0",
+        "policy:company-consistency:v1:c0"
+      ]
+    },
+    {
+      "id": "policy-consistency",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:approval-requirements:v1:c0",
+        "policy:company-consistency:v1:c0",
+        "policy:company-consistency:v1:c1",
+        "policy:required-records:v1:c0",
+        "policy:reviewer-responsibilities:v1:c0"
+      ]
+    },
+    {
+      "id": "policy-replacement",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:document-replacements:v1:c0",
+        "policy:required-records:v1:c1",
+        "policy:document-replacements:v1:c1",
+        "policy:unreadable-evidence:v1:c0",
+        "policy:approval-requirements:v1:c0"
+      ]
+    },
+    {
+      "id": "policy-unreadable",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:unreadable-evidence:v1:c1",
+        "policy:reviewer-responsibilities:v1:c0",
+        "policy:reviewer-responsibilities:v1:c1"
+      ]
+    },
+    {
+      "id": "policy-correction",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:correction-requests:v1:c0",
+        "policy:document-replacements:v1:c0",
+        "policy:required-records:v1:c0",
+        "policy:reviewer-responsibilities:v1:c1",
+        "policy:unreadable-evidence:v1:c0"
+      ]
+    },
+    {
+      "id": "document-invoice",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:b5dee449-b0ab-4122-a023-9feebad20791:v1:p0:c0"
+      ]
+    },
+    {
+      "id": "document-conflict",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:6ff1353b-c0d3-4b84-a2a8-7c69b6bec218:v1:p0:c0",
+        "document:e2bad049-0042-43a9-be91-5403ae8970e4:v1:p1:c0"
+      ]
+    },
+    {
+      "id": "missing-invoice",
+      "hit_at_5": true,
+      "returned_source_ids": []
+    },
+    {
+      "id": "policy-required-fields",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:approval-requirements:v1:c0",
+        "policy:company-consistency:v1:c0",
+        "policy:required-records:v1:c0",
+        "policy:approval-requirements:v1:c1",
+        "policy:correction-requests:v1:c0"
+      ]
+    },
+    {
+      "id": "policy-required-documents",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:approval-requirements:v1:c0",
+        "policy:company-consistency:v1:c0",
+        "policy:required-records:v1:c1",
+        "policy:unreadable-evidence:v1:c0",
+        "policy:company-consistency:v1:c1"
+      ]
+    },
+    {
+      "id": "policy-name-variation",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:approval-requirements:v1:c0",
+        "policy:company-consistency:v1:c0",
+        "policy:company-consistency:v1:c1",
+        "policy:required-records:v1:c0",
+        "policy:required-records:v1:c1"
+      ]
+    },
+    {
+      "id": "policy-registration-conflict",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:company-consistency:v1:c0",
+        "policy:approval-requirements:v1:c0",
+        "policy:required-records:v1:c0",
+        "policy:reviewer-responsibilities:v1:c0",
+        "policy:reviewer-responsibilities:v1:c1"
+      ]
+    },
+    {
+      "id": "policy-older-version",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:approval-requirements:v1:c0",
+        "policy:document-replacements:v1:c1",
+        "policy:approval-requirements:v1:c1",
+        "policy:required-records:v1:c1",
+        "policy:unreadable-evidence:v1:c0"
+      ]
+    },
+    {
+      "id": "policy-reviewer-source",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:reviewer-responsibilities:v1:c0",
+        "policy:reviewer-responsibilities:v1:c1",
+        "policy:approval-requirements:v1:c0",
+        "policy:company-consistency:v1:c0",
+        "policy:source-and-citation:v1:c0"
+      ]
+    },
+    {
+      "id": "policy-request-reason",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:approval-requirements:v1:c0",
+        "policy:correction-requests:v1:c0",
+        "policy:reviewer-responsibilities:v1:c1",
+        "policy:unreadable-evidence:v1:c0",
+        "policy:company-consistency:v1:c1"
+      ]
+    },
+    {
+      "id": "policy-approval-blockers",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:approval-requirements:v1:c1",
+        "policy:approval-requirements:v1:c0",
+        "policy:company-consistency:v1:c0",
+        "policy:document-replacements:v1:c1",
+        "policy:reviewer-responsibilities:v1:c0"
+      ]
+    },
+    {
+      "id": "policy-missing-text",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:unreadable-evidence:v1:c0",
+        "policy:unreadable-evidence:v1:c1",
+        "policy:approval-requirements:v1:c0",
+        "policy:required-records:v1:c1",
+        "policy:company-consistency:v1:c0"
+      ]
+    },
+    {
+      "id": "policy-citation-source",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "policy:source-and-citation:v1:c0",
+        "policy:reviewer-responsibilities:v1:c0",
+        "policy:reviewer-responsibilities:v1:c1",
+        "policy:approval-requirements:v1:c1",
+        "policy:company-consistency:v1:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-104",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:6ff1353b-c0d3-4b84-a2a8-7c69b6bec218:v1:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-105",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:49dacea8-a96b-47b3-8023-7fd1f7d91695:v1:p1:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-106",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:03b057f3-bd4f-4f94-a2fb-29de5d7b45f7:v1:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-107",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:831aaabc-8e8a-45e4-a77b-00659bfc34c4:v2:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-108",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:446a9491-f9ea-45c6-8ae9-a18b115b7dc6:v1:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-110",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:890a807b-3230-4c70-a6bb-da51e6ed8ac4:v1:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-111",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:b81dbdbd-bf5b-4a9e-a04c-4b5f5f7b722c:v1:p1:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-112",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:2b5e6504-0950-41ed-9f9f-5a66347e0c68:v2:p1:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-113",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:6896ec40-9254-4ff4-b6a0-e961a5adbd11:v2:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-114",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:3e46f3b7-b0b7-4432-9aa1-2e47cdb1a883:v1:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-115",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:207706e1-b72c-4bf1-96f7-89cf99dee273:v1:p1:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-116",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:fdcc96e5-a80c-41f3-8b72-77dbecf7a673:v1:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-117",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:d7f56a9b-47f3-4f63-9e18-5216f0735d61:v2:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-118",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:ed8a70b6-a60e-4934-872d-af5ab7c19b83:v2:p1:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-119",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:2cea0b06-934b-4b09-a6cf-2334b9aa048d:v2:p0:c0"
+      ]
+    },
+    {
+      "id": "document-invoice-120",
+      "hit_at_5": true,
+      "returned_source_ids": [
+        "document:c4ccf71a-a873-4566-821d-3a77e8c3ab74:v2:p1:c0"
+      ]
+    },
+    {
+      "id": "missing-invoice-109",
+      "hit_at_5": true,
+      "returned_source_ids": []
+    }
+  ],
+  "passed": 35,
+  "total": 35,
+  "retrieval_recall_at_5": {
+    "hits": 33,
+    "labelled_relevant_cases": 33
+  },
+  "missing_evidence_abstention": {
+    "passed": 2,
+    "cases": 2
+  }
+}

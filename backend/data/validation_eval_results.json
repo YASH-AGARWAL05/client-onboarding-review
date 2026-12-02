@@ -1,0 +1,192 @@
+{
+  "evaluated_at_utc": "2026-12-02T07:57:34.610144+00:00",
+  "mode": "deterministic seeded document processing",
+  "cases": [
+    {
+      "number": 101,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 102,
+      "expected": "company_name_conflict",
+      "actual": "company_name_conflict",
+      "expected_flag_codes": [
+        "company_name_discrepancy"
+      ],
+      "actual_flag_codes": [
+        "company_name_discrepancy"
+      ],
+      "passed": true
+    },
+    {
+      "number": 103,
+      "expected": "missing_invoice",
+      "actual": "missing_invoice",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 104,
+      "expected": "registration_conflict",
+      "actual": "registration_conflict",
+      "expected_flag_codes": [
+        "registration_number_conflict"
+      ],
+      "actual_flag_codes": [
+        "registration_number_conflict"
+      ],
+      "passed": true
+    },
+    {
+      "number": 105,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 106,
+      "expected": "company_name_conflict",
+      "actual": "company_name_conflict",
+      "expected_flag_codes": [
+        "company_name_discrepancy"
+      ],
+      "actual_flag_codes": [
+        "company_name_discrepancy"
+      ],
+      "passed": true
+    },
+    {
+      "number": 107,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 108,
+      "expected": "unreadable_document",
+      "actual": "unreadable_document",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 109,
+      "expected": "missing_invoice",
+      "actual": "missing_invoice",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 110,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 111,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 112,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 113,
+      "expected": "registration_conflict",
+      "actual": "registration_conflict",
+      "expected_flag_codes": [
+        "registration_number_conflict"
+      ],
+      "actual_flag_codes": [
+        "registration_number_conflict"
+      ],
+      "passed": true
+    },
+    {
+      "number": 114,
+      "expected": "registration_conflict",
+      "actual": "registration_conflict",
+      "expected_flag_codes": [
+        "registration_number_conflict"
+      ],
+      "actual_flag_codes": [
+        "registration_number_conflict"
+      ],
+      "passed": true
+    },
+    {
+      "number": 115,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 116,
+      "expected": "company_name_conflict",
+      "actual": "company_name_conflict",
+      "expected_flag_codes": [
+        "company_name_discrepancy"
+      ],
+      "actual_flag_codes": [
+        "company_name_discrepancy"
+      ],
+      "passed": true
+    },
+    {
+      "number": 117,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 118,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 119,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    },
+    {
+      "number": 120,
+      "expected": "ready",
+      "actual": "ready",
+      "expected_flag_codes": [],
+      "actual_flag_codes": [],
+      "passed": true
+    }
+  ],
+  "passed": 20,
+  "total": 20
+}

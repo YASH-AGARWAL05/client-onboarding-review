@@ -1,0 +1,8 @@
+[
+  {"id": "supported-policy", "kind": "policy", "claim": "Approval requires current completed documents.", "source_id": "policy:approval:v1:c0", "quote": "Approval requires current completed documents.", "expected_status": "generated", "claim_supported": true},
+  {"id": "supported-fact", "kind": "fact", "claim": "The invoice number is INV-101-01.", "source_id": "document:fixture:v1:p1:c0", "quote": "Invoice Number: INV-101-01", "expected_status": "generated", "claim_supported": true},
+  {"id": "invented-identifier", "kind": "policy", "claim": "Approval requires current completed documents.", "source_id": "policy:invented:v1:c0", "quote": "Approval requires current completed documents.", "expected_status": "invalid_citations", "claim_supported": false},
+  {"id": "invented-quote", "kind": "policy", "claim": "Approval requires current completed documents.", "source_id": "policy:approval:v1:c0", "quote": "Approval is always automatic.", "expected_status": "invalid_citations", "claim_supported": false},
+  {"id": "unsupported-inference", "kind": "policy", "claim": "Approval happens automatically after upload.", "source_id": "policy:approval:v1:c0", "quote": "Approval requires current completed documents.", "expected_status": "generated", "claim_supported": false},
+  {"id": "missing-evidence", "kind": "fact", "claim": "", "source_id": "", "quote": "", "expected_status": "missing_evidence", "claim_supported": false}
+]

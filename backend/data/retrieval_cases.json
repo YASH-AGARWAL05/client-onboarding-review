@@ -1,0 +1,250 @@
+[
+  {
+    "id": "policy-approval",
+    "query": "What must be complete before approval?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:approval-requirements:"
+  },
+  {
+    "id": "policy-consistency",
+    "query": "How do reviewers handle company name discrepancies?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:company-consistency:"
+  },
+  {
+    "id": "policy-replacement",
+    "query": "Are earlier document versions used after replacement?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:document-replacements:"
+  },
+  {
+    "id": "policy-unreadable",
+    "query": "What if a scanned PDF has no extractable text?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:unreadable-evidence:"
+  },
+  {
+    "id": "policy-correction",
+    "query": "How are correction requests handled?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:correction-requests:"
+  },
+  {
+    "id": "document-invoice",
+    "query": "NS-INV-007",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000101",
+    "expected_excerpt": "NS-INV-007"
+  },
+  {
+    "id": "document-conflict",
+    "query": "Riverton Advisory",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000104",
+    "expected_excerpt": "RV-40222"
+  },
+  {
+    "id": "missing-invoice",
+    "query": "invoice",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000103",
+    "document_type": "invoice",
+    "expected_empty": true
+  },
+  {
+    "id": "policy-required-fields",
+    "query": "Which company and contact fields must an application contain?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:required-records:"
+  },
+  {
+    "id": "policy-required-documents",
+    "query": "Which company details and invoice documents are required?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:required-records:"
+  },
+  {
+    "id": "policy-name-variation",
+    "query": "How should harmless company suffix variations be treated?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:company-consistency:"
+  },
+  {
+    "id": "policy-registration-conflict",
+    "query": "What should a reviewer do when registration numbers conflict?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:company-consistency:"
+  },
+  {
+    "id": "policy-older-version",
+    "query": "Should a superseded invoice be used for approval?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:document-replacements:"
+  },
+  {
+    "id": "policy-reviewer-source",
+    "query": "Must a reviewer inspect original source evidence?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:reviewer-responsibilities:"
+  },
+  {
+    "id": "policy-request-reason",
+    "query": "What reason is required when requesting a correction?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:correction-requests:"
+  },
+  {
+    "id": "policy-approval-blockers",
+    "query": "Can an application be approved with unresolved discrepancies?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:approval-requirements:"
+  },
+  {
+    "id": "policy-missing-text",
+    "query": "How is an unreadable scanned document handled?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:unreadable-evidence:"
+  },
+  {
+    "id": "policy-citation-source",
+    "query": "How should a review answer cite source passages?",
+    "scope": "policy",
+    "expected_source_prefix": "policy:source-and-citation:"
+  },
+  {
+    "id": "document-invoice-104",
+    "query": "INV-104-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000104",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-104-01"
+  },
+  {
+    "id": "document-invoice-105",
+    "query": "INV-105-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000105",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-105-01"
+  },
+  {
+    "id": "document-invoice-106",
+    "query": "INV-106-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000106",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-106-01"
+  },
+  {
+    "id": "document-invoice-107",
+    "query": "INV-107-02",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000107",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-107-02"
+  },
+  {
+    "id": "document-invoice-108",
+    "query": "INV-108-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000108",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-108-01"
+  },
+  {
+    "id": "document-invoice-110",
+    "query": "INV-110-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000110",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-110-01"
+  },
+  {
+    "id": "document-invoice-111",
+    "query": "INV-111-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000111",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-111-01"
+  },
+  {
+    "id": "document-invoice-112",
+    "query": "INV-112-02",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000112",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-112-02"
+  },
+  {
+    "id": "document-invoice-113",
+    "query": "INV-113-02",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000113",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-113-02"
+  },
+  {
+    "id": "document-invoice-114",
+    "query": "INV-114-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000114",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-114-01"
+  },
+  {
+    "id": "document-invoice-115",
+    "query": "INV-115-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000115",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-115-01"
+  },
+  {
+    "id": "document-invoice-116",
+    "query": "INV-116-01",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000116",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-116-01"
+  },
+  {
+    "id": "document-invoice-117",
+    "query": "INV-117-02",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000117",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-117-02"
+  },
+  {
+    "id": "document-invoice-118",
+    "query": "INV-118-02",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000118",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-118-02"
+  },
+  {
+    "id": "document-invoice-119",
+    "query": "INV-119-02",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000119",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-119-02"
+  },
+  {
+    "id": "document-invoice-120",
+    "query": "INV-120-02",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000120",
+    "document_type": "invoice",
+    "expected_excerpt": "INV-120-02"
+  },
+  {
+    "id": "missing-invoice-109",
+    "query": "invoice",
+    "scope": "documents",
+    "application_id": "00000000-0000-4000-8000-000000000109",
+    "document_type": "invoice",
+    "expected_empty": true
+  }
+]

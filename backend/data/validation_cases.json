@@ -1,0 +1,22 @@
+[
+  {"number": 101, "outcome": "ready", "flag_codes": []},
+  {"number": 102, "outcome": "company_name_conflict", "flag_codes": ["company_name_discrepancy"]},
+  {"number": 103, "outcome": "missing_invoice", "flag_codes": []},
+  {"number": 104, "outcome": "registration_conflict", "flag_codes": ["registration_number_conflict"]},
+  {"number": 105, "outcome": "ready", "flag_codes": []},
+  {"number": 106, "outcome": "company_name_conflict", "flag_codes": ["company_name_discrepancy"]},
+  {"number": 107, "outcome": "ready", "flag_codes": []},
+  {"number": 108, "outcome": "unreadable_document", "flag_codes": []},
+  {"number": 109, "outcome": "missing_invoice", "flag_codes": []},
+  {"number": 110, "outcome": "ready", "flag_codes": []},
+  {"number": 111, "outcome": "ready", "flag_codes": []},
+  {"number": 112, "outcome": "ready", "flag_codes": []},
+  {"number": 113, "outcome": "registration_conflict", "flag_codes": ["registration_number_conflict"]},
+  {"number": 114, "outcome": "registration_conflict", "flag_codes": ["registration_number_conflict"]},
+  {"number": 115, "outcome": "ready", "flag_codes": []},
+  {"number": 116, "outcome": "company_name_conflict", "flag_codes": ["company_name_discrepancy"]},
+  {"number": 117, "outcome": "ready", "flag_codes": []},
+  {"number": 118, "outcome": "ready", "flag_codes": []},
+  {"number": 119, "outcome": "ready", "flag_codes": []},
+  {"number": 120, "outcome": "ready", "flag_codes": []}
+]

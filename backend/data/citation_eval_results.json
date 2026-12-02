@@ -1,0 +1,63 @@
+{
+  "evaluated_at_utc": "2026-12-02T07:57:37.606658+00:00",
+  "mode": "controlled generated text; no model or network calls",
+  "cases": [
+    {
+      "id": "supported-policy",
+      "expected_status": "generated",
+      "actual_status": "generated",
+      "claim_supported_by_passage_label": true,
+      "passed": true
+    },
+    {
+      "id": "supported-fact",
+      "expected_status": "generated",
+      "actual_status": "generated",
+      "claim_supported_by_passage_label": true,
+      "passed": true
+    },
+    {
+      "id": "invented-identifier",
+      "expected_status": "invalid_citations",
+      "actual_status": "invalid_citations",
+      "claim_supported_by_passage_label": false,
+      "passed": true
+    },
+    {
+      "id": "invented-quote",
+      "expected_status": "invalid_citations",
+      "actual_status": "invalid_citations",
+      "claim_supported_by_passage_label": false,
+      "passed": true
+    },
+    {
+      "id": "unsupported-inference",
+      "expected_status": "generated",
+      "actual_status": "generated",
+      "claim_supported_by_passage_label": false,
+      "passed": true
+    },
+    {
+      "id": "missing-evidence",
+      "expected_status": "missing_evidence",
+      "actual_status": "missing_evidence",
+      "claim_supported_by_passage_label": false,
+      "passed": true
+    }
+  ],
+  "expected_status_passed": 6,
+  "total": 6,
+  "invalid_identifier_or_quote_rejected": {
+    "passed": 2,
+    "cases": 2
+  },
+  "missing_evidence_abstention": {
+    "passed": 1,
+    "cases": 1
+  },
+  "generated_claim_support_by_label": {
+    "supported": 2,
+    "generated": 3
+  },
+  "limitation": "An exact quote and valid source ID do not establish that a claim follows from its passage."
+}

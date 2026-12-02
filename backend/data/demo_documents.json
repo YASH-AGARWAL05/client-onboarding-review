@@ -1,0 +1,312 @@
+[
+  {
+    "application_id": "00000000-0000-4000-8000-000000000101",
+    "document_type": "company_details",
+    "filename": "northstar-company.pdf",
+    "content": "Company Name: Northstar Consulting Ltd\nRegistration Number: NS-10482"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000101",
+    "document_type": "invoice",
+    "filename": "northstar-invoice.txt",
+    "content": "Invoice Number: NS-INV-007\nInvoice Date: 2026-11-12\nCompany Name: Northstar Consulting Limited\nRegistration Number: NS10482"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000102",
+    "document_type": "company_details",
+    "filename": "brightline-company.txt",
+    "content": "Company Name: Brightline Studio Ltd\nRegistration Number: BL-22019"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000102",
+    "document_type": "invoice",
+    "filename": "brightline-invoice.pdf",
+    "content": "Invoice Number: BL-INV-014\nInvoice Date: 2026-11-14\nCompany Name: Brightlane Studio Ltd\nRegistration Number: BL-22019"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000103",
+    "document_type": "company_details",
+    "filename": "northstar-trading-company.pdf",
+    "content": "Company Name: Northstar Trading Ltd\nRegistration Number: NT-34780"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000104",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "riverton-advisory-company.pdf",
+    "content": "Company Name: Riverton Advisory Ltd\nRegistration Number: RV-40221"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000104",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "riverton-advisory-invoice.txt",
+    "content": "Invoice Number: INV-104-01\nInvoice Date: 2026-11-16\nCompany Name: Riverton Advisory Ltd\nRegistration Number: RV-40222"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000105",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "copperline-analytics-company.txt",
+    "content": "Company Name: Copperline Analytics Limited\nRegistration Number: CA-55820"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000105",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "copperline-analytics-invoice.pdf",
+    "content": "Invoice Number: INV-105-01\nInvoice Date: 2026-11-17\nCompany Name: Copperline Analytics Ltd\nRegistration Number: CA-55820"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000106",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "harbour-point-partners-company.pdf",
+    "content": "Company Name: Harbour Point Partners Ltd\nRegistration Number: HP-27104"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000106",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "harbour-point-partners-invoice.txt",
+    "content": "Invoice Number: INV-106-01\nInvoice Date: 2026-11-18\nCompany Name: Harbor Point Partners Ltd\nRegistration Number: HP-27104"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000107",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "orchard-field-services-company.txt",
+    "content": "Company Name: Orchard Field Services Ltd\nRegistration Number: OF-39118"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000107",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "orchard-field-services-invoice.pdf",
+    "content": "Invoice Number: INV-107-01\nInvoice Date: 2026-11-19\nCompany Name: Orchard Fields Services Ltd\nRegistration Number: OF-39118"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000107",
+    "document_type": "invoice",
+    "version": 2,
+    "filename": "orchard-field-services-invoice-replacement.txt",
+    "content": "Invoice Number: INV-107-02\nInvoice Date: 2026-11-28\nCompany Name: Orchard Field Services Ltd\nRegistration Number: OF-39118"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000108",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "stonebridge-design-company.pdf",
+    "content": ""
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000108",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "stonebridge-design-invoice.txt",
+    "content": "Invoice Number: INV-108-01\nInvoice Date: 2026-11-02\nCompany Name: Stonebridge Design Ltd\nRegistration Number: SD-70341"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000109",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "pinecrest-digital-company.txt",
+    "content": "Company Name: Pinecrest Digital Ltd\nRegistration Number: PD-48105"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000110",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "westbrook-research-company.pdf",
+    "content": "Company Name: Westbrook Research Ltd\nRegistration Number: WR-11980"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000110",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "westbrook-research-invoice.txt",
+    "content": "Invoice Number: INV-110-01\nInvoice Date: 2026-11-04\nCompany Name: Westbrook Research Ltd\nRegistration Number: WR-11980"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000111",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "larchwell-consulting-company.txt",
+    "content": "Company Name: Larchwell Consulting Limited\nRegistration Number: LC-67209"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000111",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "larchwell-consulting-invoice.pdf",
+    "content": "Invoice Number: INV-111-01\nInvoice Date: 2026-11-05\nCompany Name: Larchwell Consulting Ltd\nRegistration Number: LC-67209"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000112",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "redfern-logistics-company.pdf",
+    "content": "Company Name: Redfern Logistics Ltd\nRegistration Number: RL-55062"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000112",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "redfern-logistics-invoice.txt",
+    "content": "Invoice Number: INV-112-01\nInvoice Date: 2026-11-06\nCompany Name: Redfern Logistics Ltd\nRegistration Number: RL-55062"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000112",
+    "document_type": "invoice",
+    "version": 2,
+    "filename": "redfern-logistics-invoice-replacement.pdf",
+    "content": "Invoice Number: INV-112-02\nInvoice Date: 2026-11-28\nCompany Name: Redfern Logistics Ltd\nRegistration Number: RL-55062"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000113",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "cedar-vale-studio-company.txt",
+    "content": "Company Name: Cedar Vale Studio Ltd\nRegistration Number: CV-18472"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000113",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "cedar-vale-studio-invoice.pdf",
+    "content": "Invoice Number: INV-113-01\nInvoice Date: 2026-11-07\nCompany Name: Cedar Vale Studio Ltd\nRegistration Number: CV-18427"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000113",
+    "document_type": "invoice",
+    "version": 2,
+    "filename": "cedar-vale-studio-invoice-replacement.txt",
+    "content": "Invoice Number: INV-113-02\nInvoice Date: 2026-11-28\nCompany Name: Cedar Vale Studio Ltd\nRegistration Number: CV-18427"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000114",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "briarline-systems-company.pdf",
+    "content": "Company Name: Briarline Systems Ltd\nRegistration Number: BS-99314"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000114",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "briarline-systems-invoice.txt",
+    "content": "Invoice Number: INV-114-01\nInvoice Date: 2026-11-08\nCompany Name: Briarline Systems Ltd\nRegistration Number: BS-99341"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000115",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "elmstead-services-company.txt",
+    "content": "Company Name: Elmstead Services Ltd\nRegistration Number: ES-43210"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000115",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "elmstead-services-invoice.pdf",
+    "content": "Invoice Number: INV-115-01\nInvoice Date: 2026-11-09\nCompany Name: Elmstead Services Ltd\nRegistration Number: ES-43210"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000116",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "aster-works-company.pdf",
+    "content": "Company Name: Aster Works Ltd\nRegistration Number: AW-29401"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000116",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "aster-works-invoice.txt",
+    "content": "Invoice Number: INV-116-01\nInvoice Date: 2026-11-10\nCompany Name: Asterwork Ltd\nRegistration Number: AW-29401"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000117",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "willow-bay-trading-company.txt",
+    "content": "Company Name: Willow Bay Trading Ltd\nRegistration Number: WB-61107"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000117",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "willow-bay-trading-invoice.pdf",
+    "content": "Invoice Number: INV-117-01\nInvoice Date: 2026-11-11\nCompany Name: Willow Bay Trading Ltd\nRegistration Number: WB-61107"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000117",
+    "document_type": "invoice",
+    "version": 2,
+    "filename": "willow-bay-trading-invoice-replacement.txt",
+    "content": "Invoice Number: INV-117-02\nInvoice Date: 2026-11-28\nCompany Name: Willow Bay Trading Ltd\nRegistration Number: WB-61107"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000118",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "brookside-planning-company.pdf",
+    "content": "Company Name: Brookside Planning Ltd\nRegistration Number: BP-80816"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000118",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "brookside-planning-invoice.txt",
+    "content": "Invoice Number: INV-118-01\nInvoice Date: 2026-11-12\nCompany Name: Brookside Planning Ltd\nRegistration Number: BP-80816"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000118",
+    "document_type": "invoice",
+    "version": 2,
+    "filename": "brookside-planning-invoice-replacement.pdf",
+    "content": "Invoice Number: INV-118-02\nInvoice Date: 2026-11-28\nCompany Name: Brookside Planning Ltd\nRegistration Number: BP-80816"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000119",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "juniper-office-company.txt",
+    "content": "Company Name: Juniper Office Ltd\nRegistration Number: JO-34092"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000119",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "juniper-office-invoice.pdf",
+    "content": "Invoice Number: INV-119-01\nInvoice Date: 2026-11-13\nCompany Name: Juniper Office Ltd\nRegistration Number: JO-34092"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000119",
+    "document_type": "invoice",
+    "version": 2,
+    "filename": "juniper-office-invoice-replacement.txt",
+    "content": "Invoice Number: INV-119-02\nInvoice Date: 2026-11-28\nCompany Name: Juniper Office Ltd\nRegistration Number: JO-34092"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000120",
+    "document_type": "company_details",
+    "version": 1,
+    "filename": "meadowline-support-company.pdf",
+    "content": "Company Name: Meadowline Support Ltd\nRegistration Number: MS-52701"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000120",
+    "document_type": "invoice",
+    "version": 1,
+    "filename": "meadowline-support-invoice.txt",
+    "content": "Invoice Number: INV-120-01\nInvoice Date: 2026-11-14\nCompany Name: Meadowline Support Ltd\nRegistration Number: MS-52701"
+  },
+  {
+    "application_id": "00000000-0000-4000-8000-000000000120",
+    "document_type": "invoice",
+    "version": 2,
+    "filename": "meadowline-support-invoice-replacement.pdf",
+    "content": "Invoice Number: INV-120-02\nInvoice Date: 2026-11-28\nCompany Name: Meadowline Support Ltd\nRegistration Number: MS-52701"
+  }
+]

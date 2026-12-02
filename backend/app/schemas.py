@@ -78,3 +78,19 @@ class ValidationOut(BaseModel):
     can_submit: bool
     can_approve: bool
     blockers: list[str]
+    submit_blockers: list[str] = []
+    approval_blockers: list[str] = []
+
+
+class FlagResolutionIn(BaseModel):
+    expected_version: int = Field(ge=1)
+    status: str
+    reason: str = Field(min_length=1, max_length=2000)
+
+
+class CorrectionIn(BaseModel):
+    expected_version: int = Field(ge=1)
+    document_id: str
+    field_name: str = Field(min_length=1, max_length=50)
+    corrected_value: str = Field(min_length=1, max_length=500)
+    reason: str = Field(min_length=1, max_length=2000)

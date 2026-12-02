@@ -20,14 +20,70 @@ services:
     environment:
       DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://intake:local_demo_only@db:5432/intake}
       COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      REDIS_URL: redis://redis:6379/0
+      STORAGE_ROOT: /data
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_GENERATION_MODEL: ${OPENAI_GENERATION_MODEL:-gpt-5.4-mini}
+      OPENAI_EMBEDDING_MODEL: ${OPENAI_EMBEDDING_MODEL:-text-embedding-3-small}
+      MCP_URL: http://mcp:8001/mcp
+      MCP_SHARED_SECRET: ${MCP_SHARED_SECRET:-intake_local_mcp_secret_change_before_deployment_2026}
+      CHUNK_CHARS: ${CHUNK_CHARS:-900}
+      CHUNK_OVERLAP: ${CHUNK_OVERLAP:-100}
     ports:
       - "127.0.0.1:8000:8000"
     depends_on:
       db:
         condition: service_healthy
+      redis:
+        condition: service_healthy
     volumes:
       - ./backend:/app
+      - ./private-storage:/data
     command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  mcp:
+    build: ./backend
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://intake:local_demo_only@db:5432/intake}
+      MCP_SHARED_SECRET: ${MCP_SHARED_SECRET:-intake_local_mcp_secret_change_before_deployment_2026}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_EMBEDDING_MODEL: ${OPENAI_EMBEDDING_MODEL:-text-embedding-3-small}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app
+    command: uvicorn app.mcp_server:app --host 0.0.0.0 --port 8001 --reload
+
+  redis:
+    image: redis:7.4-alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  worker:
+    build: ./backend
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://intake:local_demo_only@db:5432/intake}
+      REDIS_URL: redis://redis:6379/0
+      STORAGE_ROOT: /data
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_EMBEDDING_MODEL: ${OPENAI_EMBEDDING_MODEL:-text-embedding-3-small}
+      CHUNK_CHARS: ${CHUNK_CHARS:-900}
+      CHUNK_OVERLAP: ${CHUNK_OVERLAP:-100}
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app
+      - ./private-storage:/data
+    command: rq worker documents --url redis://redis:6379/0 --path /app
 
   web:
     build: ./frontend

@@ -1,3 +1,5 @@
+from typing import Literal
+
 from fastapi import Depends, FastAPI, HTTPException, Query, Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -5,6 +7,7 @@ from sqlalchemy import func, or_, select
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
+from app.actions_api import router as actions_router
 from app.auth import (
     COOKIE_NAME,
     AuthContext,
@@ -16,7 +19,11 @@ from app.auth import (
     require_reviewer_write,
 )
 from app.db import database_is_ready, get_db
+from app.document_rules import validate_application
+from app.documents_api import router as documents_router
 from app.models import Application, AuditEvent, AuthSession, Decision, User
+from app.product_api import router as product_router
+from app.retrieval_api import router as retrieval_router
 from app.schemas import (
     ApplicationCreate,
     ApplicationOut,
@@ -34,7 +41,6 @@ from app.workflow import (
     scoped_application,
     transition,
     update_fields,
-    validate_application,
 )
 
 
@@ -43,7 +49,11 @@ class HealthResponse(BaseModel):
     database: str
 
 
-app = FastAPI(title="Intake API", version="0.2.0")
+app = FastAPI(title="Intake API", version="0.6.0")
+app.include_router(documents_router)
+app.include_router(retrieval_router)
+app.include_router(actions_router)
+app.include_router(product_router)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
@@ -87,6 +97,7 @@ def logout(response: Response, context: AuthContext = Depends(require_csrf), db:
 def list_applications(
     status: str | None = None, q: str | None = None,
     limit: int = Query(default=20, ge=1, le=100), offset: int = Query(default=0, ge=0),
+    sort: Literal["updated", "company", "status"] = "updated", direction: Literal["asc", "desc"] = "desc",
     context: AuthContext = Depends(get_context), db: Session = Depends(get_db),
 ) -> ApplicationPage:
     base = select(Application).where(Application.workspace_id == context.user.workspace_id)
@@ -98,7 +109,9 @@ def list_applications(
         term = f"%{q.strip()[:100]}%"
         base = base.where(or_(Application.company_name.ilike(term), Application.registration_number.ilike(term)))
     total = db.scalar(select(func.count()).select_from(base.subquery())) or 0
-    items = db.scalars(base.order_by(Application.updated_at.desc(), Application.id).limit(limit).offset(offset)).all()
+    column = {"updated": Application.updated_at, "company": Application.company_name, "status": Application.status}[sort]
+    ordering = column.asc() if direction == "asc" else column.desc()
+    items = db.scalars(base.order_by(ordering, Application.id).limit(limit).offset(offset)).all()
     return ApplicationPage(items=[ApplicationOut.model_validate(item) for item in items], total=total, limit=limit, offset=offset)
 
 
@@ -120,7 +133,7 @@ def get_application(application_id: str, context: AuthContext = Depends(get_cont
 
 @app.get("/applications/{application_id}/validation", response_model=ValidationOut)
 def get_validation(application_id: str, context: AuthContext = Depends(get_context), db: Session = Depends(get_db)) -> ValidationOut:
-    return validate_application(scoped_application(db, application_id, context.user))
+    return validate_application(db, scoped_application(db, application_id, context.user))
 
 
 @app.get("/applications/{application_id}/decisions")
